@@ -25,12 +25,14 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-STEP 1: Identifying the given model.
+**STEP 1:**
+Identifying the given model.
 
-STEP 2: Importing the components. Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+**STEP 2: Importing the components.**
+Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
 
-STEP 3: We place the base model onto the X-Y plane.
-
+**STEP 3:**
+We place the base model onto the X-Y plane.
 ### STEP 4: Aligning the components
 Then we align the imported, Gear linkage model, in its respective slot of the base.
 For aligning the component onto the base, we use the align option, available in Modify>Align.
