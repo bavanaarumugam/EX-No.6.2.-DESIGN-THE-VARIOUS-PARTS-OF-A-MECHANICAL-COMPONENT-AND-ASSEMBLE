@@ -1,5 +1,5 @@
 # EX No.6.2.DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
-## DATE:
+## DATE:03-12-2026
 
 ## AIM: 
 To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
@@ -25,10 +25,10 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 
 ## PROCEDURE:
 ### STEP 1: 
- Identifying the given model.
+ Open Fusion 360 software and create a new design.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+### STEP 2: 
+Draw the rectangle wi
 
 ### STEP 3: 
 We place the base model onto the X-Y plane.
@@ -48,6 +48,7 @@ If the components do not fit properly into the slots, it can be moved into the s
 ![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
 
 ## OUTPUT:
+<img width="1222" height="866" alt="image" src="https://github.com/user-attachments/assets/37514c6e-9ef4-4979-b6d2-3f7ff53b688d" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
