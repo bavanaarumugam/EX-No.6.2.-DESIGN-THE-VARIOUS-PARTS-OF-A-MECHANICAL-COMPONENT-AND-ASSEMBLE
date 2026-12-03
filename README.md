@@ -11,6 +11,15 @@ To Design the various parts of a mechanical component and assemble it using a bo
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## COMMANDS USED:
+STEP 1:
+Identifying the given model.
+
+STEP 2: Importing the components.
+Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+
+STEP 3:
+We place the base model onto the X-Y plane.
+
 ### Align: 
 The Align tool allows you to align, distribute or organize selected elements, annotations, tags and text along the axis you specify. Furthermore, the Arrange feature will automatically neatly place your tags around the current view.
 The Align plug-in for Autodesk® Revit® can help to save time while producing complex drawings with large sets of annotation.
